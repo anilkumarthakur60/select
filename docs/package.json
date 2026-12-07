@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "vitepress": "^1.6.4",
-    "@vitejs/plugin-vue-jsx": "^5.1.5",
+    "@vitejs/plugin-vue-jsx": "^5.1.7",
     "@anil-labs/select-vue": "workspace:*",
     "@anil-labs/select-core": "workspace:*"
   }
