@@ -135,7 +135,7 @@ const selectedFlat = ref<number[]>([])
 
 <template>
   <article class="card">
-    <h2>Tree  checkbox select</h2>
+    <h2>Tree checkbox select</h2>
     <p>
       Multi-level categories. Tick a parent to select all leaves under it, tick leaves individually
       for partial coverage. Search filters across every level and reveals matches.
@@ -154,9 +154,9 @@ const selectedFlat = ref<number[]>([])
   </article>
 
   <article class="card">
-    <h2>Tree  flat (children: [])</h2>
+    <h2>Tree flat (children: [])</h2>
     <p>
-      The same component handles your flat list  when no node has children, it renders as a plain
+      The same component handles your flat list when no node has children, it renders as a plain
       checkbox list.
     </p>
     <VTreeSelect

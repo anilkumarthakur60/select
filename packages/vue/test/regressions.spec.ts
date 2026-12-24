@@ -91,7 +91,7 @@ describe('focus()', () => {
 
 describe('keyboard-operable clear and tag remove', () => {
   // Both were tabindex={-1} with mousedown-only handlers. Keyboard activation
-  // of a <button> arrives as `click`, never `mousedown`, so they were inert 
+  // of a <button> arrives as `click`, never `mousedown`, so they were inert
   // and in single mode there was no keyboard path to clear at all.
   it('clears via a keyboard-synthesised click', async () => {
     wrapper = mount(VSelect, {

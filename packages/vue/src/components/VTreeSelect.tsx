@@ -752,7 +752,7 @@ export default defineComponent({
             controlEl.value = el as HTMLElement | null
           }}
           class="vselect-control"
-          // Combobox semantics follow the element that actually takes focus 
+          // Combobox semantics follow the element that actually takes focus
           // the search input when searchable, this div otherwise. Same
           // WAI-ARIA 1.2 rationale as VSelect.
           role={props.searchable ? undefined : 'combobox'}

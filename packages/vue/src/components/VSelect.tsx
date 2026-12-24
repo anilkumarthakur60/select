@@ -276,7 +276,7 @@ export default defineComponent({
       // option's value, so a value containing a double quote ('5" nails', a
       // Windows path, a quoted product name) produced an invalid selector and
       // threw SyntaxError out of the nextTick callbacks below, where nothing
-      // could catch it. Ids are document-unique, so no selector is needed 
+      // could catch it. Ids are document-unique, so no selector is needed
       // and this keeps working when the menu is teleported out of the root.
       const el = document.getElementById(`${baseId.value}-opt-${opt.id}`)
       // jsdom (test env) and some older browsers don't implement scrollIntoView.
@@ -658,7 +658,7 @@ export default defineComponent({
                 aria-required={props.required || undefined}
                 // Always present, not just while the placeholder shows. The
                 // placeholder is stripped once a value is picked, so the
-                // focused input was left with NO accessible name at all 
+                // focused input was left with NO accessible name at all
                 // and `ariaLabel` previously landed on the unfocusable div.
                 aria-label={props.ariaLabel ?? props.placeholder}
                 aria-activedescendant={activeOptionId.value}
@@ -685,7 +685,7 @@ export default defineComponent({
                   aria-label="Clear selection"
                   // tabindex 0, and onClick alongside onMousedown. This was
                   // tabindex={-1} with a mousedown-only handler, so it was
-                  // both unreachable by Tab and inert to keyboard activation 
+                  // both unreachable by Tab and inert to keyboard activation
                   // the browser delivers Enter/Space on a button as `click`,
                   // not `mousedown`. In single mode there was then no keyboard
                   // path to clear a value at all, since Backspace-to-deselect
