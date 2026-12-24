@@ -1,5 +1,5 @@
 /**
- * Compares two values for selection purposes. Object identity by reference 
+ * Compares two values for selection purposes. Object identity by reference
  * structural equality is intentionally out of scope so consumers control how
  * values flow through v-model (use a primitive id + accessor instead).
  *
