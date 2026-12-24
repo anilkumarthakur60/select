@@ -8,7 +8,7 @@ import type { OptionLike } from '@anil-labs/select-core'
 
 // Solid adapter is *headless*: no JSX component shipped, just a primitive
 // that wires the framework-agnostic machine to a Solid signal so consumers
-// get reactivity in their own `.tsx`. Tree-select is not supported here 
+// get reactivity in their own `.tsx`. Tree-select is not supported here
 // use the Vue adapter for hierarchical selection.
 //
 // Usage:

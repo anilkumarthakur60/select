@@ -1,7 +1,7 @@
 # Theming
 
 Every visual decision in the component is exposed as a CSS custom property
-on `.vselect`. Override them anywhere in your stylesheet  no SCSS
+on `.vselect`. Override them anywhere in your stylesheet no SCSS
 recompile required.
 
 ## The big picture
@@ -19,7 +19,7 @@ recompile required.
 ```
 
 The default stylesheet is wrapped in `@layer vselect`, so consumer rules
-written outside any layer always win the cascade  you don't need
+written outside any layer always win the cascade you don't need
 specificity hacks like `.vselect.vselect`.
 
 ```css

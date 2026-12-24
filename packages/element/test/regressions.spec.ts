@@ -133,7 +133,7 @@ describe('tag removal', () => {
 
 describe('remount', () => {
   // disconnectedCallback tore the wiring down unconditionally, but
-  // connectedCallback re-established it only behind `if (!this.machine)` 
+  // connectedCallback re-established it only behind `if (!this.machine)`
   // still truthy on re-connect. The machine kept working while the DOM stopped
   // updating: state and UI silently desynced. Triggered by v-if, list
   // reordering, or moving a node into a portal.

@@ -538,7 +538,7 @@ export function createSelectMachine<T extends OptionLike = OptionLike>(
   }
 
   function createFromQuery() {
-    // Trimmed, so the created tag is the same string the user sees offered 
+    // Trimmed, so the created tag is the same string the user sees offered
     // and a whitespace-only query creates nothing at all.
     const q = state.query.trim()
     if (!taggableResolved() || !q) return
